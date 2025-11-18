@@ -4,25 +4,14 @@
 
 ---
 
-## 🎯 Current Sprint: Project Setup & Discovery
+## 🎯 Current Sprint: Web Development Setup
 
 ### In Progress
 - None yet
 
 ### Pending
 
-#### Phase 1: Game Design & Planning
-
-- [ ] **Research copyright and fair use** (Added: 2025-11-18)
-  - Research fair use guidelines for fan games
-  - Look into similar fan projects and how they handled IP
-  - Consider reaching out to Sony Pictures Television
-  - Document findings and approach
-  
-- [ ] **Choose tech stack** (Added: 2025-11-18)
-  - Evaluate: Swift/SwiftUI vs. React Native/Flutter vs. Unity
-  - Consider: development speed, performance, future Android port, trivia game needs
-  - Set up development environment once decided
+#### Phase 2: Web Project Setup
   
 - [ ] **Design UI/UX mockups** (Added: 2025-11-18)
   - Sketch main screens (menu, question, results, stats)
@@ -42,20 +31,84 @@
   - Verify all answers with episode references
   - Test questions with other Seinfeld fans for quality
 
-#### Phase 2: Development Setup
-- [ ] **Initialize code repository** (Added: 2025-11-18)
-  - Set up Git repository
-  - Create .gitignore
-  - Set up branch strategy
+- [ ] **Set up web project structure** (Added: 2025-11-18)
+  - Create folder structure (css/, js/, data/, assets/)
+  - Create index.html with basic HTML5 structure
+  - Create main.css for styling foundation
+  - Create app.js for main application logic
+  - Set up responsive design foundation
   
-- [ ] **Set up project structure** (Added: 2025-11-18)
-  - Create initial project in chosen framework
-  - Set up folder structure
-  - Configure build settings
+- [ ] **Create questions database structure** (Added: 2025-11-18)
+  - Design JSON schema for questions
+  - Create questions.json template file
+  - Define fields: question, answers[], correctAnswer, category, difficulty, episodeRef, funFact
+  - Add sample questions for testing
   
-- [ ] **Set up testing framework** (Added: 2025-11-18)
-  - Configure unit testing
-  - Set up test folder structure
+- [ ] **Build first 50 questions** (Added: 2025-11-18)
+  - Research episodes using seinfeldscripts.com
+  - Create mix of difficulties (20 Easy, 20 Medium, 10 Hard)
+  - Cover multiple categories (quotes, characters, episodes)
+  - Verify all answers with episode references
+  - Test questions with friends for quality
+
+#### Phase 3: Core Game Development
+
+- [ ] **Implement question display system** (Added: 2025-11-18)
+  - Load questions from JSON file
+  - Display question text and answer options
+  - Handle answer selection
+  - Show correct/incorrect feedback
+  
+- [ ] **Build scoring system** (Added: 2025-11-18)
+  - Track correct/incorrect answers
+  - Calculate points with difficulty multipliers
+  - Implement streak bonuses
+  - Display current score during game
+  
+- [ ] **Add timer functionality** (Added: 2025-11-18)
+  - 15-second countdown per question
+  - Visual timer display
+  - Auto-advance when time expires
+  - Optional sound effect at 5 seconds
+  
+- [ ] **Create navigation and menus** (Added: 2025-11-18)
+  - Main menu screen
+  - Game mode selection
+  - Settings screen (sound on/off, difficulty)
+  - Results/stats screen
+  
+- [ ] **Implement Quick Play mode** (Added: 2025-11-18)
+  - 10 random questions
+  - Mixed difficulty
+  - Session results at end
+  - Play again option
+
+#### Phase 4: Polish & Testing
+
+- [ ] **Add responsive design** (Added: 2025-11-18)
+  - Test on iPhone Safari
+  - Test on iPad
+  - Test on Android Chrome
+  - Test on desktop browsers
+  - Fix layout issues
+  
+- [ ] **Add visual polish** (Added: 2025-11-18)
+  - Animations for transitions
+  - Visual feedback for correct/incorrect
+  - Loading states
+  - Smooth scrolling
+  
+- [ ] **Test LocalStorage** (Added: 2025-11-18)
+  - Save game progress
+  - Save stats
+  - Test data persistence
+  - Handle storage errors gracefully
+  
+- [ ] **Family/friends testing** (Added: 2025-11-18)
+  - Get feedback on difficulty
+  - Test on their devices
+  - Fix reported bugs
+  - Adjust based on feedback
 
 ---
 
@@ -80,6 +133,22 @@
   - Defined question types and categories
   - Designed progression system (achievements, unlockables)
   - Updated PRD.md with specific trivia game features
+
+- [x] **Research copyright and fair use** (Completed: 2025-11-18)
+  - Researched fair use guidelines and precedent cases
+  - Found Castle Rock Entertainment v. Carol Publishing case (direct precedent)
+  - Documented legal risks and options in COPYRIGHT_RESEARCH.md
+  - **DECISION: Private use only** - no public distribution
+  - Practical risk assessment: Very low for private, non-commercial use
+  - Can use full Seinfeld content for personal/family enjoyment
+
+- [x] **Choose tech stack and platform** (Completed: 2025-11-18)
+  - Evaluated: iOS app vs. web-based
+  - Considered: distribution method, development complexity, reach
+  - **DECISION: Web-based application (HTML/CSS/JavaScript)**
+  - Rationale: Works on all devices, easier to share with family, simpler development, no app store needed
+  - Updated PLANNING.md and PRD.md with web architecture
+  - Defined file structure and technical approach
 
 ---
 

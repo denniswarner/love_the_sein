@@ -1,6 +1,8 @@
-# PRD: Love the Sein - Seinfeld Game
+# PRD: Love the Sein - Seinfeld Trivia Game
 
-**Status:** Initial Planning  
+**Status:** Planning Complete - Ready for Development  
+**Platform:** Web-based (Browser)  
+**Distribution:** Private/Local Only  
 **Owner:** dewarner  
 **Last Updated:** 2025-11-18
 
@@ -8,27 +10,29 @@
 
 ## 🎯 Goal
 
-Create a free iPhone game that celebrates the TV show "Seinfeld" and provides entertaining gameplay for fans of the show.
+Create a free web-based trivia game that celebrates the TV show "Seinfeld" and provides entertaining gameplay for family and friends. The game will run in any web browser and work on all devices.
 
 ---
 
 ## 📊 Success Metrics
 
 - **Primary:**
-  - App Store rating of 4+ stars
-  - 80% of users return to play again within 7 days
+  - Fun and engaging gameplay for family and friends
+  - 80% of players return to play again
   - Average session length of 10+ minutes
+  - Smooth performance across all devices
 
 - **Secondary:**
-  - 1,000+ downloads in first 3 months
-  - Positive community feedback from Seinfeld fans
-  - Low crash rate (< 1%)
+  - Complete all planned game modes
+  - 500+ quality trivia questions
+  - Zero game-breaking bugs
+  - Personal satisfaction with quality
 
 ---
 
 ## 🤔 Problem
 
-Seinfeld fans want to engage with the show in interactive ways beyond just watching reruns. There's a gap in quality, free Seinfeld-themed mobile games that capture the humor and memorable moments of the show.
+Want a fun way to engage with Seinfeld content with family and friends beyond just watching reruns. Need a trivia game that works on any device and doesn't require app stores or complicated setup.
 
 ---
 
@@ -144,54 +148,65 @@ A **trivia/quiz game** that tests players' knowledge of Seinfeld through engagin
 ## 🛠️ Technical Implementation
 
 ### Platform
-- iOS (iPhone)
-- Minimum iOS version: TBD
-- Target devices: iPhone 12 and newer for optimal experience
+- Web browser (all modern browsers)
+- Works on: iPhone, iPad, Android phones/tablets, desktop computers
+- Responsive design for all screen sizes
+- No installation required - just open in browser
 
-### Tech Stack (To Be Decided)
-**Option 1: Native iOS**
-- Swift + SwiftUI
-- SpriteKit for 2D graphics
-- CoreData for local storage
+### Tech Stack (DECIDED)
+**Web-Based Application:**
+- **Frontend:** HTML5, CSS3, JavaScript (or React if needed)
+- **Styling:** CSS Grid/Flexbox for responsive design (or Tailwind CSS)
+- **Data Storage:** LocalStorage for game progress and stats
+- **Questions:** JSON file containing all trivia questions
+- **No backend needed** - everything runs client-side
 
-**Option 2: Cross-Platform**
-- React Native or Flutter (for future Android expansion)
-- Appropriate game library/framework
-
-**Option 3: Game Engine**
-- Unity (export to iOS)
-- Easier for complex game mechanics
+### Progressive Web App (PWA) Features
+- Can be added to home screen (looks like native app)
+- Works offline after first load
+- Fast and responsive
+- No app store required
 
 ### Data Storage
-- Local storage for game progress
-- No user accounts required (initially)
-- Optional iCloud sync for backup
+- LocalStorage for game progress and stats
+- Questions stored in JSON file
+- No user accounts required
+- No external APIs or network calls
 
 ---
 
 ## 📅 Timeline
 
-**Phase 1: Discovery & Design** (Current)
-- [ ] Decide on game type/genre
-- [ ] Create game design document
-- [ ] Choose tech stack
-- [ ] Design mockups
+**Phase 1: Discovery & Design** ✅ COMPLETE
+- [x] Decide on game type/genre (Trivia)
+- [x] Create game design document
+- [x] Choose tech stack (Web-based)
+- [x] Research copyright (Private use only)
 
-**Phase 2: Development**
-- [ ] Set up development environment
-- [ ] Build core gameplay
-- [ ] Implement UI/UX
-- [ ] Add content
+**Phase 2: Setup & Questions** (Current)
+- [ ] Set up web project structure
+- [ ] Create HTML/CSS/JS foundation
+- [ ] Build questions database (JSON)
+- [ ] Create first 50 questions
 
-**Phase 3: Polish & Testing**
-- [ ] Beta testing with friends/family
+**Phase 3: Core Development**
+- [ ] Implement question display and answering
+- [ ] Build scoring system
+- [ ] Add timer functionality
+- [ ] Create main menu and navigation
+- [ ] Implement game modes (Quick Play first)
+
+**Phase 4: Polish & Testing**
+- [ ] Add animations and sound effects
+- [ ] Test on multiple devices (iPhone, iPad, Android, desktop)
 - [ ] Bug fixes and optimization
-- [ ] TestFlight beta testing
+- [ ] Friends/family testing session
 
-**Phase 4: Launch**
-- [ ] App Store submission
-- [ ] Launch materials (screenshots, description, etc.)
-- [ ] Soft launch and gather feedback
+**Phase 5: Finalization**
+- [ ] Complete all 500+ questions
+- [ ] Final polish and bug fixes
+- [ ] Package for easy sharing
+- [ ] Create instructions for family/friends
 
 *No fixed deadlines - passion project pace*
 
@@ -200,35 +215,39 @@ A **trivia/quiz game** that tests players' knowledge of Seinfeld through engagin
 ## 🚧 Open Questions
 
 1. ✅ ~~**Game Type:**~~ DECIDED - Trivia/Quiz Game
-2. **Copyright:** How to handle Seinfeld intellectual property legally? Need fair use research
-3. **Tech Stack:** Native iOS (Swift) vs. cross-platform (React Native/Flutter) vs. game engine (Unity)?
-4. **Art Style:** Minimal/icon-based vs. character illustrations vs. text-only?
-5. **Audio:** Can we use show audio clips legally, or do we need original sound effects only?
-6. **Monetization:** Truly free forever, or free with optional donations/tips?
-7. **Content Creation:** What tool/system to manage 500+ questions? (Spreadsheet, JSON, database?)
-8. **Question Verification:** How to ensure all questions are accurate? Manual research per episode?
-9. **Beta Testing:** Who will test? How to gather feedback from Seinfeld fans?
+2. ✅ ~~**Copyright:**~~ DECIDED - Private use only, no public distribution
+3. ✅ ~~**Tech Stack:**~~ DECIDED - Web-based (HTML/CSS/JavaScript)
+4. ✅ ~~**Platform:**~~ DECIDED - Browser-based, works on all devices
+5. **Framework:** Vanilla JavaScript vs. React? (Start with vanilla, migrate if needed)
+6. **Art Style:** Minimal/icon-based vs. character illustrations vs. text-only?
+7. **Audio:** Original sound effects only (safer than show audio)
+8. **Content Creation:** JSON file for questions - manage with text editor or spreadsheet export
+9. **Question Verification:** Manual research per episode using scripts and episode guides
+10. **Hosting:** Just files vs. simple local server for family network?
 
 ---
 
-## 🎯 Out of Scope (for now)
+## 🎯 Out of Scope
 
-- Android version
+- Public distribution (App Store, public websites, etc.)
+- Monetization (ads, purchases, donations)
+- User accounts or cloud sync
 - Multiplayer features
-- In-app purchases or ads
 - Social media integration
-- Leaderboards
-- Live events or updates
+- Public leaderboards
+- Backend server or APIs
+- App store submission
 
 ---
 
 ## 📝 Notes
 
-- This is a fan-made, non-commercial project
-- Must include appropriate disclaimers about unofficial nature
+- This is a fan-made, non-commercial project **for private use only**
+- Will include appropriate disclaimers about unofficial nature
 - Copyright holder: Sony Pictures Television
-- Consider reaching out for permission or operating under fair use
-- Priority is fun and celebration of the show, not profit
+- **Legal status:** Private, non-distributed use = very low practical risk (see COPYRIGHT_RESEARCH.md)
+- **Distribution:** Share files directly with family/friends only - NO public hosting
+- Priority is fun and celebration of the show with loved ones
 
 ---
 

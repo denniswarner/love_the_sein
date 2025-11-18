@@ -5,16 +5,17 @@
 ## Project Overview (The 5W+H)
 
 ### WHAT - The Project
-**Description:** A game centered around the TV show "Seinfeld"
+**Description:** A web-based trivia game centered around the TV show "Seinfeld"
 **Scope:** 
-- iPhone app game based on Seinfeld characters, episodes, and memorable moments
-- Free to download and play
-- In scope: Game mechanics, UI/UX, Seinfeld content integration
-- Out of scope: Android version (initially), monetization, multiplayer features
+- Browser-based trivia game featuring Seinfeld characters, episodes, and memorable moments
+- Free and private - for personal use with family and friends only
+- Works on any device with a web browser (iPhones, iPads, Android, computers)
+- In scope: Game mechanics, UI/UX, Seinfeld content integration, offline capability
+- Out of scope: Public distribution, monetization, App Store submission, multiplayer features
 
 **Deliverables:** 
-- iOS game application
-- App Store submission materials
+- Web-based game application (HTML/CSS/JavaScript)
+- Local deployment instructions
 - User documentation
 - Source code and tests
 
@@ -35,33 +36,77 @@
 **Key Milestones:** TBD based on game design decisions
 
 ### WHERE - The Context
-**Platform/Environment:** iOS (iPhone app)
-**System Context:** Native iOS application
-**Integration Points:** App Store, potentially cloud storage for game progress
+**Platform/Environment:** Web browser (works on all devices)
+**System Context:** Client-side web application (runs entirely in browser)
+**Integration Points:** Local storage for game progress, no external services needed
 
 ### HOW - The Approach
-**Methodology:** Iterative development, passion project pace
+**Methodology:** Iterative development, passion project pace, web-first approach
 **Success Metrics:** 
-- User engagement and retention
-- App Store ratings
-- Community feedback from Seinfeld fans
+- Fun gameplay experience for family and friends
+- Smooth performance across devices
 - Personal satisfaction with game quality
+- Replayability and engagement
 
-**Tech Stack & Budget:** TBD (to be determined based on game design)
+**Tech Stack & Budget:** Web technologies (HTML/CSS/JavaScript or React), FREE to develop and host locally
 
 ---
 
 ## Technical Stack
-- **Platform:** iOS
-- **Language:** TBD (Swift for native iOS, or React Native/Flutter for cross-platform potential)
-- **Framework:** TBD
-- **Game Engine:** TBD (consider Unity, SpriteKit, or custom)
-- **Database:** TBD (likely local storage with CoreData or SQLite)
-- **Testing:** XCTest (if Swift) or appropriate framework for chosen stack
-- **Deployment:** TestFlight for beta testing, App Store for production
+- **Platform:** Web (all browsers, all devices)
+- **Language:** JavaScript (or TypeScript for type safety)
+- **Framework:** Vanilla JS (simple) OR React (if more complex UI needed)
+- **Styling:** CSS3 / Tailwind CSS for responsive design
+- **Database:** LocalStorage or IndexedDB for game progress
+- **Testing:** Jest for unit tests, Playwright/Cypress for E2E tests
+- **Deployment:** Local files (share via AirDrop/email/USB) or local network server
 
 ## Architecture
-[To be defined after game concept and tech stack decisions]
+
+**Client-Side Web Application:**
+```
+┌─────────────────────────────────────┐
+│         Browser (Client)            │
+│                                     │
+│  ┌──────────────────────────────┐  │
+│  │     UI Layer (HTML/CSS)      │  │
+│  └──────────────────────────────┘  │
+│                                     │
+│  ┌──────────────────────────────┐  │
+│  │   Game Logic (JavaScript)    │  │
+│  │  - Question management       │  │
+│  │  - Scoring system            │  │
+│  │  - Timer logic               │  │
+│  └──────────────────────────────┘  │
+│                                     │
+│  ┌──────────────────────────────┐  │
+│  │  Data Layer (LocalStorage)   │  │
+│  │  - Questions database (JSON) │  │
+│  │  - User progress             │  │
+│  │  - Stats/achievements        │  │
+│  └──────────────────────────────┘  │
+└─────────────────────────────────────┘
+```
+
+**File Structure:**
+```
+/love_the_sein/
+├── index.html          # Main entry point
+├── css/
+│   ├── main.css        # Styles
+│   └── mobile.css      # Responsive styles
+├── js/
+│   ├── app.js          # Main application logic
+│   ├── questions.js    # Question database
+│   ├── game.js         # Game mechanics
+│   └── storage.js      # LocalStorage handler
+├── data/
+│   └── questions.json  # Question database
+├── assets/
+│   ├── images/         # Icons, backgrounds
+│   └── sounds/         # Sound effects
+└── README.md           # Setup instructions
+```
 
 ## Key Features
 [To be defined after game design phase - will include Seinfeld-themed gameplay elements]
@@ -76,21 +121,24 @@
 [To be identified during development]
 
 ## Performance Requirements
-- Smooth 60 FPS gameplay on supported iPhone models
-- Fast app launch (< 3 seconds)
-- Minimal battery drain
-- Small app size for easy download
+- Smooth 60 FPS animations in browser
+- Instant page load (< 1 second)
+- Responsive on all screen sizes (mobile, tablet, desktop)
+- Small file size (< 5 MB total for easy sharing)
+- Works offline (no internet required after initial load)
 
 ## Security Considerations
-- User data privacy (if storing any user information)
-- Secure storage of game progress locally
-- Compliance with App Store guidelines
-- Copyright considerations for Seinfeld content usage
+- User data privacy (game progress stored locally only)
+- No external API calls or data transmission
+- No user tracking or analytics
+- All data stays on user's device
 
 ## Legal Considerations
 - **Important:** This is a fan-made game using copyrighted Seinfeld content
-- Research fair use and fan work guidelines
-- Consider reaching out to Sony Pictures Television (copyright holder)
-- May need to include disclaimers that this is unofficial fan work
-- Cannot monetize without proper licensing
+- **Distribution:** Private use only - NOT for public distribution
+- **Monetization:** Completely free, no ads, no revenue
+- **Status:** For personal entertainment with family and friends only
+- **Disclaimer:** Include notice that this is unofficial fan work
+- **Risk Assessment:** See COPYRIGHT_RESEARCH.md for full legal analysis
+- **Practical Risk:** Very low - private, non-commercial use typically not pursued
 
